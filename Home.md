@@ -4,10 +4,10 @@
 ![image](https://user-images.githubusercontent.com/12151062/194948584-bf9c66df-baee-4a6d-9e5b-0aed267abc7a.png)
 ### L2-L3 Creating simple schematic with xschem
 ![image](https://user-images.githubusercontent.com/12151062/194958946-b8caeea8-73d6-4b94-a17d-c1790f8b1d02.png)
-
+L4 Creating the symbol ; testbench schematic and simulation without parasitics
 ![image](https://user-images.githubusercontent.com/12151062/194962573-c99d420e-ece5-4c9f-857e-7b2c75803624.png)
-![image](https://user-images.githubusercontent.com/12151062/194970565-9be07088-1d24-493f-9474-d896ffcff752.png)
 ### L5 Importing schematic to Layout and Inverter layout
+![image](https://user-images.githubusercontent.com/12151062/194970565-9be07088-1d24-493f-9474-d896ffcff752.png)
 ![image](https://user-images.githubusercontent.com/12151062/194970986-9aa4e9d0-f3dd-4015-8361-aabe643c9fc1.png)
 ### L6 post layout simulation
 ![image](https://user-images.githubusercontent.com/12151062/194972511-6209bb69-ebcb-49b5-8e91-d22954c19e12.png)

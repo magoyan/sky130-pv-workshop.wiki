@@ -49,3 +49,11 @@ CIF input style is now "sky130(vendor)"
 % gds read /usr/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
 ```
 ![image](https://user-images.githubusercontent.com/12151062/195440276-6611639a-abe6-45fa-a1e8-52e8c744ee6d.png)
+```
+% gds noduplicates 
+0
+% gds noduplicates true
+% cif istyle  sky130(vendor)
+Input style sky130(vendor): scaleFactor=2, multiplier=2
+CIF input style is now "sky130(vendor)"
+```

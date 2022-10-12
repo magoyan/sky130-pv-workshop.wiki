@@ -38,5 +38,14 @@ CIF input style is now "sky130()"
 sky130()
 % gds read /usr/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
 ```
-Since the style use for sky130 is not the vendor one pin name appear as text instead of label
+Since the style use for sky130 is not the vendor one pin nameq appear as text instead of label
 ![image](https://user-images.githubusercontent.com/12151062/195438742-aa59b337-1255-4620-9f5d-cd348eea2b5d.png)
+
+Select the vendor style. Pin names appear now as label
+```
+% cif istyle  sky130(vendor)
+Input style sky130(vendor): scaleFactor=2, multiplier=2
+CIF input style is now "sky130(vendor)"
+% gds read /usr/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+```
+![image](https://user-images.githubusercontent.com/12151062/195440276-6611639a-abe6-45fa-a1e8-52e8c744ee6d.png)

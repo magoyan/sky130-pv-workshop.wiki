@@ -60,7 +60,7 @@ CIF input style is now "sky130(vendor)"
 ![image](https://user-images.githubusercontent.com/12151062/195442417-3dc480ea-fb43-4120-97f6-635107f323cf.png)
 
 ## L2 ports
-gds miss metadata such as port class, port use  , never the port index order are preserve
+gds misses metadata such as port class, port use  , never the port index order are preserve
 ```
 Reading "sky130_fd_sc_hd__and2b_1".
 Warning:  cell sky130_fd_sc_hd__and2b_1 already existed before reading GDS!

@@ -98,3 +98,7 @@ But it doesn't not contain any information about pin order. Reading the ngspice 
 ![image](https://user-images.githubusercontent.com/12151062/195453474-fdcb6b46-5c9f-4173-b66a-0299b5e6fb7c.png)
 Trying to figure out the difference between abstract view and gds , we load the and2_1 lef file and save it as a gds file
 ![image](https://user-images.githubusercontent.com/12151062/195454782-22f333a2-7a6d-4a4f-adc7-9e5320514403.png)
+Reading back the gds file we've just save we see things go wrong because Magic is not suppose to do that.
+Lef files know about two kinds of metal pins and obstructions.
+![image](https://user-images.githubusercontent.com/12151062/195456180-a4d3d2fe-84f0-455b-b778-961a10899bb3.png)
+ 

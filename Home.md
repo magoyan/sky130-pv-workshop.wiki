@@ -59,5 +59,27 @@ CIF input style is now "sky130(vendor)"
 ```
 ![image](https://user-images.githubusercontent.com/12151062/195442417-3dc480ea-fb43-4120-97f6-635107f323cf.png)
 
-![image](https://user-images.githubusercontent.com/12151062/195444316-c633ef0a-830e-47f3-989d-713b991f82c7.png)
-
+## L2 ports
+gds miss metadata such as port class, port use  , never the port index order are preserve
+```
+Reading "sky130_fd_sc_hd__and2b_1".
+Warning:  cell sky130_fd_sc_hd__and2b_1 already existed before reading GDS!
+% 
+% port index
+3
+% port index
+Exactly one label may be present under the cursor box.
+Use "port <name> ..." to specify a uniqe port.
+% port index
+Exactly one label may be present under the cursor box.
+Use "port <name> ..." to specify a uniqe port.
+% port first
+1
+% port 1 name
+VPWR
+% port 1 class
+default
+% port 1 use
+default
+% 
+```

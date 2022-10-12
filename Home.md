@@ -88,7 +88,11 @@ default
 
 ## L3 abstract views
 Reading the lef file and loading nand2_1.
-We can see what exactly is an abstract view, we don't find transistors they  main purpose is for place and route.
+We can see what exactly is an abstract view, we don't find transistors it's main purpose is for place and route.
 We can also see using commands port  name , class  and use  that abstract view embed metadata
 ![image](https://user-images.githubusercontent.com/12151062/195450990-86b56a63-16a2-4505-9d99-09ccb7f20a8d.png)
-
+But it doesn't not contain any information about pin order. Reading the ngspice netlist corresponding to the stdcells solve this issue:
+```
+% readspice /usr/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice
+```
+![image](https://user-images.githubusercontent.com/12151062/195453474-fdcb6b46-5c9f-4173-b66a-0299b5e6fb7c.png)

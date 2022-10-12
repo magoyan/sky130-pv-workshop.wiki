@@ -23,6 +23,7 @@ michel.agoyan@pv-workshop-05:~/lab2$ cp /usr/share/pdk/sky130A/libs.tech/magic/s
 michel.agoyan@pv-workshop-05:~/lab2$ magic -d XR
 ```
 exploring style
+
 From the tcl console of magic :
 ```
 Main console display active (Tcl8.6.8 / Tk8.6.8)

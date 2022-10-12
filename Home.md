@@ -38,3 +38,5 @@ CIF input style is now "sky130()"
 sky130()
 % gds read /usr/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
 ```
+Since the style use for sky130 is not the vendor one pin name appear as text instead of label
+![image](https://user-images.githubusercontent.com/12151062/195438742-aa59b337-1255-4620-9f5d-cd348eea2b5d.png)

@@ -58,3 +58,6 @@ Input style sky130(vendor): scaleFactor=2, multiplier=2
 CIF input style is now "sky130(vendor)"
 ```
 ![image](https://user-images.githubusercontent.com/12151062/195442417-3dc480ea-fb43-4120-97f6-635107f323cf.png)
+
+![image](https://user-images.githubusercontent.com/12151062/195444316-c633ef0a-830e-47f3-989d-713b991f82c7.png)
+

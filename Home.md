@@ -101,4 +101,9 @@ Trying to figure out the difference between abstract view and gds , we load the 
 Reading back the gds file we've just save we see things go wrong because Magic is not suppose to do that.
 Lef files know about two kinds of metal pins and obstructions.
 ![image](https://user-images.githubusercontent.com/12151062/195456180-a4d3d2fe-84f0-455b-b778-961a10899bb3.png)
- 
+```
+```
+%property
+{LEFclass CORE} {LEFsite unithd} {FIXED_BBOX 0 0 460 544} {GDS_FILE $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds} {GDS_START 336980} {GDS_END 341822} {LEFsymmetry X Y R90} {path 0.000 13.600 11.500 13.600 }
+```
+‌‌

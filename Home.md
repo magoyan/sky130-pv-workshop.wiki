@@ -22,3 +22,18 @@ michel.agoyan@pv-workshop-05:~/lab2$ mkdir mag
 michel.agoyan@pv-workshop-05:~/lab2$ cp /usr/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc  .magicrc
 michel.agoyan@pv-workshop-05:~/lab2$ magic -d XR
 ```
+exploring style
+From the tcl console of magic :
+```
+Main console display active (Tcl8.6.8 / Tk8.6.8)
+% cif listall istyle
+sky130(vendor) sky130() rdlimport
+% cif list istyle
+sky130(vendor)
+% cif istyle  sky130()
+Input style sky130(): scaleFactor=2, multiplier=2
+CIF input style is now "sky130()"
+% cif list istyle
+sky130()
+% gds read /usr/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+```

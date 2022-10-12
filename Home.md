@@ -107,3 +107,16 @@ Lef files know about two kinds of metal pins and obstructions.
 {LEFclass CORE} {LEFsite unithd} {FIXED_BBOX 0 0 460 544} {GDS_FILE $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds} {GDS_START 336980} {GDS_END 341822} {LEFsymmetry X Y R90} {path 0.000 13.600 11.500 13.600 }
 ```
 ‌
+![image](https://user-images.githubusercontent.com/12151062/195459260-7081a332-3d46-4365-a84a-95be58265451.png)
+![image](https://user-images.githubusercontent.com/12151062/195459530-836fa015-9c85-42d2-a080-06327d66d16b.png)
+
+Reading gds and2_1 vendor file and examining property 
+```
+% gds readonly true
+% gds rescale false
+% gds read /usr/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds% load sky130_fd_sc_hd__and2_1
+% load sky130_fd_sc_hd__and2_1
+% property
+{FIXED_BBOX 0 0 460 544} {GDS_FILE $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds} {GDS_END 341822} {GDS_START 336980} {path 0.000 13.600 11.500 13.600 }
+% 
+```

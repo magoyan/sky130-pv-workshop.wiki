@@ -84,4 +84,11 @@ default
 % 
 ```
 
+![image](https://user-images.githubusercontent.com/12151062/195449502-e596cafe-dde7-49b5-974b-2e0cbeb265d5.png)
+
+## L3 abstract views
+Reading the lef file and loading nand2_1.
+We can see what exactly is an abstract view, we don't find transistors they  main purpose is for place and route.
+We can also see using commands port  name , class  and use  that abstract view embed metadata
+![image](https://user-images.githubusercontent.com/12151062/195450990-86b56a63-16a2-4505-9d99-09ccb7f20a8d.png)
 

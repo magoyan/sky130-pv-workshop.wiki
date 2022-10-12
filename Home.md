@@ -14,8 +14,10 @@ L4 Creating the symbol ; testbench schematic and simulation without parasitics
 
 # lab2
 ## L1
-`michel.agoyan@pv-workshop-05:~$ mkdir lab2
+...
+michel.agoyan@pv-workshop-05:~$ mkdir lab2
 michel.agoyan@pv-workshop-05:~$ cd lab2
 michel.agoyan@pv-workshop-05:~/lab2$ mkdir mag
 michel.agoyan@pv-workshop-05:~/lab2$ cp /usr/share/pdk/sky130A/libs.tech/magic/sky130A.magicrc  .magicrc
-michel.agoyan@pv-workshop-05:~/lab2$ magic -d XR`
+michel.agoyan@pv-workshop-05:~/lab2$ magic -d XR
+...

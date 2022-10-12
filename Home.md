@@ -13,7 +13,8 @@ L4 Creating the symbol ; testbench schematic and simulation without parasitics
 ![image](https://user-images.githubusercontent.com/12151062/194972511-6209bb69-ebcb-49b5-8e91-d22954c19e12.png)
 
 # lab2
-## L1
+## L1 GDS Read
+Let start  with magic setup
 ```
 michel.agoyan@pv-workshop-05:~$ mkdir lab2
 michel.agoyan@pv-workshop-05:~$ cd lab2

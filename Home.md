@@ -96,5 +96,5 @@ But it doesn't not contain any information about pin order. Reading the ngspice 
 % readspice /usr/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice
 ```
 ![image](https://user-images.githubusercontent.com/12151062/195453474-fdcb6b46-5c9f-4173-b66a-0299b5e6fb7c.png)
-Trying to figure out the difference between abstract view and gds , we load the and2_1 lef file and it as a gds
+Trying to figure out the difference between abstract view and gds , we load the and2_1 lef file and save it as a gds file
 ![image](https://user-images.githubusercontent.com/12151062/195454782-22f333a2-7a6d-4a4f-adc7-9e5320514403.png)

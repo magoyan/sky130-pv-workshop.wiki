@@ -141,3 +141,71 @@ X3 a_59_75# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0p pd=0u as=0p ps=0u w=420
 X4 X a_59_75# VGND VNB sky130_fd_pr__nfet_01v8 ad=0p pd=0u as=0p ps=0u w=650000u l=150000u
 X5 a_145_75# A a_59_75# VNB sky130_fd_pr__nfet_01v8 ad=0p pd=0u as=0p ps=0u w=420000u l=150000u
 ```
+Extracting parasitic capacitors
+```
+% ext2spice cthresh 0
+% ext2spice
+exttospice finished
+```
+At the end of the spice netlist we can see the extracted parasitic capacitors
+```
+* NGSPICE file created from sky130_fd_sc_hd__and2_1.ext - technology: sky130A
+
+.subckt sky130_fd_sc_hd__and2_1 A B VGND VNB VPB VPWR X
+X0 VPWR B a_59_75# VPB sky130_fd_pr__pfet_01v8_hvt ad=0p pd=0u as=0p ps=0u w=420000u l=150000u
+X1 X a_59_75# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0p pd=0u as=0p ps=0u w=1e+06u l=150000u
+X2 VGND B a_145_75# VNB sky130_fd_pr__nfet_01v8 ad=0p pd=0u as=0p ps=0u w=420000u l=150000u
+X3 a_59_75# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0p pd=0u as=0p ps=0u w=420000u l=150000u
+X4 X a_59_75# VGND VNB sky130_fd_pr__nfet_01v8 ad=0p pd=0u as=0p ps=0u w=650000u l=150000u
+X5 a_145_75# A a_59_75# VNB sky130_fd_pr__nfet_01v8 ad=0p pd=0u as=0p ps=0u w=420000u l=150000u
+C0 X B 0.01fF
+C1 VGND A 0.02fF
+C2 X a_59_75# 0.21fF
+C3 B VPWR 0.01fF
+C4 B A 0.15fF
+C5 VPWR a_59_75# 0.36fF
+C6 a_59_75# A 0.19fF
+C7 B VPB 0.00fF
+C8 VPB a_59_75# 0.00fF
+C9 X VPWR 0.22fF
+C10 X A 0.01fF
+C11 B VGND 0.01fF
+C12 VPWR A 0.03fF
+C13 X VPB 0.00fF
+C14 a_59_75# VGND 0.20fF
+C15 VPB VPWR 0.03fF
+```
+Some of them  have 0F value, we can filter them out by choosing a threshold
+```
+% ext2spice cthresh 0.01
+% ext2spice
+exttospice finished
+```
+```
+* NGSPICE file created from sky130_fd_sc_hd__and2_1.ext - technology: sky130A
+
+
+.subckt sky130_fd_sc_hd__and2_1 A B VGND VNB VPB VPWR X
+X0 VPWR B a_59_75# VPB sky130_fd_pr__pfet_01v8_hvt ad=0p pd=0u as=0p ps=0u w=420000u l=150000u
+X1 X a_59_75# VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0p pd=0u as=0p ps=0u w=1e+06u l=150000u
+X2 VGND B a_145_75# VNB sky130_fd_pr__nfet_01v8 ad=0p pd=0u as=0p ps=0u w=420000u l=150000u
+X3 a_59_75# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt ad=0p pd=0u as=0p ps=0u w=420000u l=150000u
+X4 X a_59_75# VGND VNB sky130_fd_pr__nfet_01v8 ad=0p pd=0u as=0p ps=0u w=650000u l=150000u
+X5 a_145_75# A a_59_75# VNB sky130_fd_pr__nfet_01v8 ad=0p pd=0u as=0p ps=0u w=420000u l=150000u
+C0 a_59_75# A 0.19fF
+C1 X A 0.01fF
+C2 VGND a_59_75# 0.20fF
+C3 VGND X 0.18fF
+C4 a_59_75# a_145_75# 0.02fF
+C5 VGND A 0.02fF
+C6 VPWR VPB 0.03fF
+C7 a_59_75# B 0.30fF
+C8 B X 0.01fF
+C9 VPWR a_59_75# 0.36fF
+C10 VPWR X 0.22fF
+C11 B A 0.15fF
+C12 VGND B 0.01fF
+C13 VPWR A 0.03fF
+C14 VGND VPWR 0.01fF
+C15 a_59_75# X 0.21fF
+```

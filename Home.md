@@ -120,3 +120,12 @@ Reading gds and2_1 vendor file and examining property
 {FIXED_BBOX 0 0 460 544} {GDS_FILE $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds} {GDS_END 341822} {GDS_START 336980} {path 0.000 13.600 11.500 13.600 }
 % 
 ```
+## L4 Basic extraction
+```
+%load sky130_fd_sc_hd__and2_1
+% extract all
+Extracting sky130_fd_sc_hd__and2_1 into sky130_fd_sc_hd__and2_1.ext:
+% ext2spice lvs
+% ext2spice
+exttospice finished.
+```

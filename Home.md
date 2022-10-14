@@ -216,8 +216,10 @@ C15 a_59_75# X 0.21fF
 ![image](https://user-images.githubusercontent.com/12151062/195882939-511d324c-9997-4316-9356-98c9620dedba.png)
 ### Exercice 1b
 *  To fix the DRC error (here pacing violation) we move the shape we select it and use the right arrow of the numpad (key 6).
-Is it possible also to use the move command. We notice that  the DRC error counter decreases by 2 when we fix the error. this because the spacing error is reported twice (on each shape)
+Is it possible also to use the move command. We notice that  the DRC error counter decreases by 2 when we fix the error. this because the spacing error is reported twice this a symetric  soacing error(on each shape)
 
 Rem : to select the part of a shape inside the selected area type 'a'
 
 ![image](https://user-images.githubusercontent.com/12151062/195886741-8faac2a8-bbec-4c6c-9ef8-38b7828508b5.png)
+*  Here the spacing error is not symetric we solve it by moving the small shape on the rigth
+![image](https://user-images.githubusercontent.com/12151062/195891114-fffef10a-3114-4cf0-b5b6-497fa78e86e9.png)

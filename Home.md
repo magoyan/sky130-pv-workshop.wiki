@@ -233,3 +233,5 @@ Rem : to select the part of a shape inside the selected area type 'a'
 ![image](https://user-images.githubusercontent.com/12151062/195938640-1b137657-fd21-4100-b272-fda1de462e02.png)
 * auto generate via  : shift + left mouse button = via to the upper layer   shift+ right mouse button = via to the under layer
 ![image](https://user-images.githubusercontent.com/12151062/195935243-d8671c7f-2424-4b86-9c9f-2445253f934b.png)
+minimum Area and minimum hole rules
+![image](https://user-images.githubusercontent.com/12151062/195943418-5095c978-7d12-4230-ae00-8137a51de572.png)

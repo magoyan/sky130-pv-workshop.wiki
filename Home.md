@@ -210,7 +210,7 @@ C14 VGND VPWR 0.01fF
 C15 a_59_75# X 0.21fF
 ```
 # Lab3
-## L1 width and Spacing rules
+## L1-2 width and Spacing rules
 ### Exercice 1a
  * Place the cursor on the shape and  then type 's' to select it and '?'  to see the report of DRC on this shapet. Here the minimum width of m2 is violated. The commands use to fix the error appear in the tkcon  
 ![image](https://user-images.githubusercontent.com/12151062/195882939-511d324c-9997-4316-9356-98c9620dedba.png)
@@ -227,3 +227,4 @@ Rem : to select the part of a shape inside the selected area type 'a'
 ### Exercice 1d
  * Here we have  to stretch the shape to git rid of the notch rule error. We use 'shift' and the 'up' key of the numpad.
 ![image](https://user-images.githubusercontent.com/12151062/195893700-4c8416cd-e545-4ce7-81dc-7fa8044143c2.png)
+## L3  Vias

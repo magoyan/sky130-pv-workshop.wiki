@@ -228,3 +228,8 @@ Rem : to select the part of a shape inside the selected area type 'a'
  * Here we have  to stretch the shape to git rid of the notch rule error. We use 'shift' and the 'up' key of the numpad.
 ![image](https://user-images.githubusercontent.com/12151062/195893700-4c8416cd-e545-4ce7-81dc-7fa8044143c2.png)
 ## L3  Vias
+![image](https://user-images.githubusercontent.com/12151062/195925367-26147d5e-7ee9-42da-9370-68a35e316bbc.png)
+* Via overlap
+![image](https://user-images.githubusercontent.com/12151062/195938640-1b137657-fd21-4100-b272-fda1de462e02.png)
+* auto generate via  : shift + left mouse button = via to the upper layer   shift+ right mouse button = via to the under layer
+![image](https://user-images.githubusercontent.com/12151062/195935243-d8671c7f-2424-4b86-9c9f-2445253f934b.png)

@@ -214,3 +214,9 @@ C15 a_59_75# X 0.21fF
 ### Exercice 1a
  * Place the cursor on the object to select then type 's' and '?'  to see the report of DRC on this object. Here the minimum width of m2 is violated. The commands use to fix the error appear in the tkcon  
 ![image](https://user-images.githubusercontent.com/12151062/195882939-511d324c-9997-4316-9356-98c9620dedba.png)
+### Exercice 1b
+*  To fix the DRC error (here pacing violation) we move the shape we select it and use the right arrow of the numpad (key 6).
+Is it possible also to use the move command.
+Rem : to select the part of a shape inside the selected area type 'a'
+
+![image](https://user-images.githubusercontent.com/12151062/195886741-8faac2a8-bbec-4c6c-9ef8-38b7828508b5.png)

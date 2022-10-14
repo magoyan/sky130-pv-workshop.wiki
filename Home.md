@@ -209,3 +209,7 @@ C13 VPWR A 0.03fF
 C14 VGND VPWR 0.01fF
 C15 a_59_75# X 0.21fF
 ```
+# Lab3
+## L1 width and Spacing rules
+### Exercice 1a
+![image](https://user-images.githubusercontent.com/12151062/195882939-511d324c-9997-4316-9356-98c9620dedba.png)

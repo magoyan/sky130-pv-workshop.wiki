@@ -225,5 +225,5 @@ Rem : to select the part of a shape inside the selected area type 'a'
 *  Here the spacing error is not symmetric we solve it by moving the small shape on the rigth
 ![image](https://user-images.githubusercontent.com/12151062/195891114-fffef10a-3114-4cf0-b5b6-497fa78e86e9.png)
 ### Exercice 1d
- *Here we have  to stretch the shape to git rid of the notch rule error. We use 'shift' and the 'up' key of the numpad.
+ * Here we have  to stretch the shape to git rid of the notch rule error. We use 'shift' and the 'up' key of the numpad.
 ![image](https://user-images.githubusercontent.com/12151062/195893700-4c8416cd-e545-4ce7-81dc-7fa8044143c2.png)
